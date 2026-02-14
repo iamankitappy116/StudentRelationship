@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\StudentsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentRelationship\\Controllers\\StudentsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\StudentStreamsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentRelationship\\Controllers\\StudentStreamsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD0C65EC-AE18-4D52-973C-D98927FA3D14}|StudentRelationship\\StudentRelationship.csproj|c:\\users\\iaman\\source\\repos\\studentrelationship\\studentrelationship\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD0C65EC-AE18-4D52-973C-D98927FA3D14}|StudentRelationship\\StudentRelationship.csproj|solutionrelative:studentrelationship\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\ProfessorsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentRelationship\\Controllers\\ProfessorsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\AdminsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentRelationship\\Controllers\\AdminsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\ParentsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StudentRelationship\\Controllers\\ParentsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "StudentRelationship\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "StudentRelationship\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T06:50:14.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "StudentRelationship\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "StudentRelationship\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvzMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T06:09:40.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentStreamsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\StudentStreamsController.cs",
+              "RelativeDocumentMoniker": "StudentRelationship\\Controllers\\StudentStreamsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\StudentStreamsController.cs",
+              "RelativeToolTip": "StudentRelationship\\Controllers\\StudentStreamsController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T06:12:11.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProfessorsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\ProfessorsController.cs",
+              "RelativeDocumentMoniker": "StudentRelationship\\Controllers\\ProfessorsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\ProfessorsController.cs",
+              "RelativeToolTip": "StudentRelationship\\Controllers\\ProfessorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T06:11:21.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\AdminsController.cs",
+              "RelativeDocumentMoniker": "StudentRelationship\\Controllers\\AdminsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\AdminsController.cs",
+              "RelativeToolTip": "StudentRelationship\\Controllers\\AdminsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T06:10:45.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParentsController.cs",
+              "DocumentMoniker": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\ParentsController.cs",
+              "RelativeDocumentMoniker": "StudentRelationship\\Controllers\\ParentsController.cs",
+              "ToolTip": "C:\\Users\\iaman\\source\\repos\\StudentRelationship\\StudentRelationship\\Controllers\\ParentsController.cs",
+              "RelativeToolTip": "StudentRelationship\\Controllers\\ParentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T06:10:12.396Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
